@@ -64,7 +64,8 @@ if (handles.size !== 1) {
 }
 
 // Write the validated list exactly as committed: the house scores the
-// posts it names, so byte-for-byte output keeps both grader runs equal.
+// posts it names, so byte-for-byte output keeps both grader runs equal
+// and the committed POSTS.json stays the single source of truth.
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, 'POSTS.json'), raw!);
 console.log(`OK: ${posts.length} post(s) from @${[...handles][0]} written to ${outputDir}/POSTS.json`);
